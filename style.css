@@ -323,3 +323,14 @@ h1 {
     width: 100%;
   }
 }
+
+.policy-panel ul {
+  margin: 0 0 16px;
+  padding-left: 22px;
+  color: #d7deea;
+  line-height: 1.78;
+}
+
+.policy-panel li {
+  margin-bottom: 6px;
+}
